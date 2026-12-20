@@ -62,12 +62,5 @@ I enjoy combining technology with creativity, building projects, experimenting w
 - Experimenting with electronics and hardware.
 - Improving my knowledge of programming and technology.
 
-### Let's Connect!
-
-I'm always open to learning, sharing ideas, and collaborating on interesting projects.
-
-- GitHub: [@safakbalci-byte](https://github.com/safakbalci-byte)
-
----
 
 *"Stay curious, keep building, and never stop learning."*
